@@ -5,7 +5,7 @@
 <!-- AUTO:STATS:START -->
 | Verified Cameras | Support Breakdown | Companion Repos | Decompiled C Functions | Brands & Formats Supported |
 | :---: | :---: | :---: | :---: | :---: |
-| **222** *(106 Lumix + 4 Leica + 55 Fujifilm + 48 Nikon + 9 Canon)* | **109 CFW-FULL** · **106 Read-Only** · **7 Plaintext** | **220** *(106 Lumix + 4 Leica + 55 Fujifilm + 48 Nikon + 7 Canon)* | **1,000,000+** *(Ghidra 12.2)* | Lumix/Leica `UPD` (`encMode=1/2/3`, Raw M4/3) · Fujifilm `.DAT` (Type 3/4/5/6/7/8 + `LENGTH=`) · Nikon `.bin` (XOR + `nkpack`) |
+| **222** *(106 Lumix + 4 Leica + 55 Fujifilm + 48 Nikon + 9 Canon)* | **114 CFW-FULL** · **101 Read-Only** · **7 Plaintext** | **220** *(106 Lumix + 4 Leica + 55 Fujifilm + 48 Nikon + 7 Canon)* | **1,000,000+** *(Ghidra 12.2)* | Lumix/Leica `UPD` (`encMode=1/2/3`, Raw M4/3) · Fujifilm `.DAT` (Type 3/4/5/6/7/8 + `LENGTH=`) · Nikon `.bin` (XOR + `nkpack`) |
 
 **Navigation:** [Panasonic Lumix (106)](./SUPPORTED_CAMERAS.md#panasonic-lumix) · [Leica (4)](./SUPPORTED_CAMERAS.md#leica) · [Fujifilm (55)](./SUPPORTED_CAMERAS.md#fujifilm) · [Nikon (48)](./SUPPORTED_CAMERAS.md#nikon) · [Canon (9)](./SUPPORTED_CAMERAS.md#canon) · [Full Matrix](./SUPPORTED_CAMERAS.md) · [Architecture](#modular-architecture) · [Quick Start](#quick-start) · [Crypto Specs](#how-panasonic-upd-mode-2-works)
 <!-- AUTO:STATS:END -->
@@ -44,9 +44,9 @@
 | [**Panasonic Lumix**](./SUPPORTED_CAMERAS.md#panasonic-lumix) | 106 | **45** | 61 | 0 | 106 | `UPD` (`encMode=1/2/3`, Raw M4/3) |
 | [**Leica**](./SUPPORTED_CAMERAS.md#leica) | 4 | **3** | 1 | 0 | 4 | Panasonic-OEM `UPD` (`encMode=1`, `.quf`) |
 | [**Fujifilm**](./SUPPORTED_CAMERAS.md#fujifilm) | 55 | **29** | 19 | 7 | 55 | `.DAT` (Type 3/4/5/6/7/8 + `LENGTH=`) |
-| [**Nikon**](./SUPPORTED_CAMERAS.md#nikon) | 48 | **32** | 16 | 0 | 48 | `.bin` (XOR + `nkpack`) |
+| [**Nikon**](./SUPPORTED_CAMERAS.md#nikon) | 48 | **37** | 11 | 0 | 48 | `.bin` (XOR + `nkpack`) |
 | [**Canon**](./SUPPORTED_CAMERAS.md#canon) | 9 | 0 | 9 | 0 | 7 | `.FIR` (`0x120` header, `~sum32`, HMAC-SHA1) |
-| [**All Brands (Full Matrix)**](./SUPPORTED_CAMERAS.md) | **222** | **109** | **106** | **7** | **220** | See [SUPPORTED_CAMERAS.md](./SUPPORTED_CAMERAS.md) for every model & companion repo |
+| [**All Brands (Full Matrix)**](./SUPPORTED_CAMERAS.md) | **222** | **114** | **101** | **7** | **220** | See [SUPPORTED_CAMERAS.md](./SUPPORTED_CAMERAS.md) for every model & companion repo |
 <!-- AUTO:COMPAT_SUMMARY:END -->
 
 ---

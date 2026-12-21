@@ -1818,35 +1818,38 @@
     {
       "id": "nikon-d3400",
       "brand": "nikon",
-      "group": "gen2-readonly",
+      "group": "gen2",
       "model": "D3400",
       "soc": "EXPEED 4 (ARM)",
       "container": "Gen 2 (0x20 digest + XOR + nkpack)",
-      "support": "READ-ONLY",
-      "verification": "CRC-16 Verified (Read-only — NO CFW)",
-      "repo": "nikon-d3400-firmware-tools"
+      "support": "CFW-FULL",
+      "verification": "100% Bit-for-Bit (SHA-1 plaintext || K8)",
+      "repo": "nikon-d3400-firmware-tools",
+      "modelCode": "1480"
     },
     {
       "id": "nikon-d5",
       "brand": "nikon",
-      "group": "gen2-readonly",
+      "group": "gen2",
       "model": "D5",
       "soc": "EXPEED 5 (ARM)",
       "container": "Gen 2 (0x20 digest + XOR + nkpack)",
-      "support": "READ-ONLY",
-      "verification": "CRC-16 Verified (Read-only — NO CFW)",
-      "repo": "nikon-d5-firmware-tools"
+      "support": "CFW-FULL",
+      "verification": "100% Bit-for-Bit (SHA-1 plaintext || K8)",
+      "repo": "nikon-d5-firmware-tools",
+      "modelCode": "870"
     },
     {
       "id": "nikon-d500",
       "brand": "nikon",
-      "group": "gen2-readonly",
+      "group": "gen2",
       "model": "D500",
       "soc": "EXPEED 5 (ARM)",
       "container": "Gen 2 (0x20 digest + XOR + nkpack)",
-      "support": "READ-ONLY",
-      "verification": "CRC-16 Verified (Read-only — NO CFW)",
-      "repo": "nikon-d500-firmware-tools"
+      "support": "CFW-FULL",
+      "verification": "100% Bit-for-Bit (SHA-1 plaintext || K8)",
+      "repo": "nikon-d500-firmware-tools",
+      "modelCode": "1110"
     },
     {
       "id": "nikon-d5600",
@@ -1863,13 +1866,14 @@
     {
       "id": "nikon-d7500",
       "brand": "nikon",
-      "group": "gen2-readonly",
+      "group": "gen2",
       "model": "D7500",
       "soc": "EXPEED 5 (ARM)",
       "container": "Gen 2 (0x20 digest + XOR + nkpack)",
-      "support": "READ-ONLY",
-      "verification": "CRC-16 Verified (Read-only — NO CFW)",
-      "repo": "nikon-d7500-firmware-tools"
+      "support": "CFW-FULL",
+      "verification": "100% Bit-for-Bit (SHA-1 plaintext || K8)",
+      "repo": "nikon-d7500-firmware-tools",
+      "modelCode": "1450"
     },
     {
       "id": "nikon-d780",
@@ -1885,13 +1889,14 @@
     {
       "id": "nikon-d850",
       "brand": "nikon",
-      "group": "gen2-readonly",
+      "group": "gen2",
       "model": "D850",
       "soc": "EXPEED 5 (ARM)",
       "container": "Gen 2 (0x20 digest + XOR + nkpack)",
-      "support": "READ-ONLY",
-      "verification": "CRC-16 Verified (Read-only — NO CFW)",
-      "repo": "nikon-d850-firmware-tools"
+      "support": "CFW-FULL",
+      "verification": "100% Bit-for-Bit (SHA-1 plaintext || K8)",
+      "repo": "nikon-d850-firmware-tools",
+      "modelCode": "1330"
     },
     {
       "id": "nikon-z5",

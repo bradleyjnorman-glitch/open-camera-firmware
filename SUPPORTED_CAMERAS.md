@@ -12,7 +12,7 @@
 | [**Panasonic Lumix**](#panasonic-lumix) | 106 | 45 | 61 | 0 | 106 |
 | [**Leica**](#leica) | 4 | 3 | 1 | 0 | 4 |
 | [**Fujifilm**](#fujifilm) | 55 | 29 | 19 | 7 | 55 |
-| [**Nikon**](#nikon) | 48 | 32 | 16 | 0 | 48 |
+| [**Nikon**](#nikon) | 48 | 37 | 11 | 0 | 48 |
 | [**Canon**](#canon) | 9 | 0 | 9 | 0 | 7 |
 
 ---
@@ -317,7 +317,7 @@ These Bayer-sensor Fujifilm bodies use a multi-section plaintext container with 
 
 ## Nikon
 
-**48 verified models** · 32 `CFW-FULL` · 16 `Read-Only` · 48 companion repos
+**48 verified models** · 37 `CFW-FULL` · 11 `Read-Only` · 48 companion repos
 
 <details open>
 <summary><strong>Nikon DSLR &amp; COOLPIX A — XOR + <code>nkpack</code> Container (31 models — CFW-FULL)</strong></summary>
@@ -361,29 +361,29 @@ All Nikon models below use the XOR-encrypted `nkpack` container format, with ful
 </details>
 
 <details open>
-<summary><strong>Nikon DSLR — Gen 2 Container (1 model — CFW-FULL (<code>0x20</code> SHA-1 + XOR + <code>nkpack</code>))</strong></summary>
+<summary><strong>Nikon DSLR — Gen 2 Container (6 models — CFW-FULL (<code>0x20</code> SHA-1 + XOR + <code>nkpack</code>))</strong></summary>
 
 These models use the Gen 2 container (`0x20` header + `0x20` spaces + 3-table XOR `@0x40`). `header[0:20]` is SHA-1 of the decrypted container followed by the 8-byte model key in [`keys.json`](./keys.json). `repack` recomputes that digest. `header[20:32]` is copied unchanged.
 
 | Model | SoC / CPU | Container | Support Level | Roundtrip SHA-256 | Companion Repo |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| **D3400** | EXPEED 4 (ARM) | Gen 2 (0x20 digest + XOR + `nkpack`) | `CFW-FULL` | **100% Bit-for-Bit (SHA-1 plaintext || K8)** | [nikon-d3400-firmware-tools](https://github.com/ocf-archive/nikon-d3400-firmware-tools) |
+| **D5** | EXPEED 5 (ARM) | Gen 2 (0x20 digest + XOR + `nkpack`) | `CFW-FULL` | **100% Bit-for-Bit (SHA-1 plaintext || K8)** | [nikon-d5-firmware-tools](https://github.com/ocf-archive/nikon-d5-firmware-tools) |
+| **D500** | EXPEED 5 (ARM) | Gen 2 (0x20 digest + XOR + `nkpack`) | `CFW-FULL` | **100% Bit-for-Bit (SHA-1 plaintext || K8)** | [nikon-d500-firmware-tools](https://github.com/ocf-archive/nikon-d500-firmware-tools) |
 | **D5600** | EXPEED 4 (ARM) | Gen 2 (0x20 digest + XOR + `nkpack`) | `CFW-FULL` | **100% Bit-for-Bit (SHA-1 plaintext || K8)** | [nikon-d5600-firmware-tools](https://github.com/ocf-archive/nikon-d5600-firmware-tools) |
+| **D7500** | EXPEED 5 (ARM) | Gen 2 (0x20 digest + XOR + `nkpack`) | `CFW-FULL` | **100% Bit-for-Bit (SHA-1 plaintext || K8)** | [nikon-d7500-firmware-tools](https://github.com/ocf-archive/nikon-d7500-firmware-tools) |
+| **D850** | EXPEED 5 (ARM) | Gen 2 (0x20 digest + XOR + `nkpack`) | `CFW-FULL` | **100% Bit-for-Bit (SHA-1 plaintext || K8)** | [nikon-d850-firmware-tools](https://github.com/ocf-archive/nikon-d850-firmware-tools) |
 
 </details>
 
 <details open>
-<summary><strong>Nikon EXPEED 5 / 6 / 7 DSLR &amp; Nikon Z — Gen 2 Container (16 models — READ-ONLY (<code>0x20</code> Digest + <code>0x20</code> Spaces + XOR + <code>nkpack</code>))</strong></summary>
+<summary><strong>Nikon EXPEED 5 / 6 / 7 DSLR &amp; Nikon Z — Gen 2 Container (11 models — READ-ONLY (<code>0x20</code> Digest + <code>0x20</code> Spaces + XOR + <code>nkpack</code>))</strong></summary>
 
 These EXPEED 5/6/7 DSLR and Nikon Z models use the Gen 2 container (`0x20` header digest + `0x20` spaces + 3-table XOR `@0x40`), with full `info` / `decrypt` / `unpack` support and CRC-16 verification (**READ-ONLY — NO CFW**, as `0x00..0x20` header digest is unverified for re-signing).
 
 | Model | SoC / CPU | Container | Support Level | Verification | Companion Repo |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **D3400** | EXPEED 4 (ARM) | Gen 2 (0x20 digest + XOR + `nkpack`) | `READ-ONLY` | CRC-16 Verified (Read-only — NO CFW) | [nikon-d3400-firmware-tools](https://github.com/ocf-archive/nikon-d3400-firmware-tools) |
-| **D5** | EXPEED 5 (ARM) | Gen 2 (0x20 digest + XOR + `nkpack`) | `READ-ONLY` | CRC-16 Verified (Read-only — NO CFW) | [nikon-d5-firmware-tools](https://github.com/ocf-archive/nikon-d5-firmware-tools) |
-| **D500** | EXPEED 5 (ARM) | Gen 2 (0x20 digest + XOR + `nkpack`) | `READ-ONLY` | CRC-16 Verified (Read-only — NO CFW) | [nikon-d500-firmware-tools](https://github.com/ocf-archive/nikon-d500-firmware-tools) |
-| **D7500** | EXPEED 5 (ARM) | Gen 2 (0x20 digest + XOR + `nkpack`) | `READ-ONLY` | CRC-16 Verified (Read-only — NO CFW) | [nikon-d7500-firmware-tools](https://github.com/ocf-archive/nikon-d7500-firmware-tools) |
 | **D780** | EXPEED 6 (ARM) | Gen 2 (0x20 digest + XOR + `nkpack`) | `READ-ONLY` | CRC-16 Verified (Read-only — NO CFW) | [nikon-d780-firmware-tools](https://github.com/ocf-archive/nikon-d780-firmware-tools) |
-| **D850** | EXPEED 5 (ARM) | Gen 2 (0x20 digest + XOR + `nkpack`) | `READ-ONLY` | CRC-16 Verified (Read-only — NO CFW) | [nikon-d850-firmware-tools](https://github.com/ocf-archive/nikon-d850-firmware-tools) |
 | **Z5** | EXPEED 6 (ARM) | Gen 2 (0x20 digest + XOR + `nkpack`) | `READ-ONLY` | CRC-16 Verified (Read-only — NO CFW) | [nikon-z5-firmware-tools](https://github.com/ocf-archive/nikon-z5-firmware-tools) |
 | **Z6** | EXPEED 6 (ARM) | Gen 2 (0x20 digest + XOR + `nkpack`) | `READ-ONLY` | CRC-16 Verified (Read-only — NO CFW) | [nikon-z6-firmware-tools](https://github.com/ocf-archive/nikon-z6-firmware-tools) |
 | **Z6 II** | EXPEED 6 (ARM) | Gen 2 (0x20 digest + XOR + `nkpack`) | `READ-ONLY` | CRC-16 Verified (Read-only — NO CFW) | [nikon-z6ii-firmware-tools](https://github.com/ocf-archive/nikon-z6ii-firmware-tools) |
