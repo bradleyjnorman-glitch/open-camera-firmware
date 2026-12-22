@@ -2883,6 +2883,18 @@
       "verification": "v4-XOR updater decrypted (DryOS, 16,955 Ghidra fns; main fw AES-128-CBC ROM key)",
       "repo": "canon-eos-7d-firmware-tools",
       "modelCode": "0x80000250"
+    },
+    {
+      "id": "nikon-coolpix-p610",
+      "brand": "nikon",
+      "group": "companion-analysis",
+      "model": "COOLPIX P610",
+      "soc": "—",
+      "container": "Expanded v1.3 firmware image",
+      "support": "READ-ONLY",
+      "verification": "External static analysis; 25,014 decompiled functions; no integrated CLI or released CFW",
+      "repo": "nikon-coolpix-p610-firmware-tools",
+      "repoOwner": "bradleyjnorman-glitch"
     }
   ]
 }
