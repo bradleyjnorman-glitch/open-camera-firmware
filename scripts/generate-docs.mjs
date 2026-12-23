@@ -269,6 +269,15 @@ const GROUPS = {
   ],
   nikon: [
     {
+      id: 'companion-analysis',
+      title: 'Nikon COOLPIX — External Firmware Analysis',
+      subtitle: 'READ-ONLY companion research',
+      intro: 'External static analysis resources; these entries do not imply support in the main CLI.',
+      columns: ['Model', 'SoC / CPU', 'Firmware Image', 'Support Level', 'Verification', 'Companion Repo'],
+      align: [':---', ':---', ':---', ':---:', ':---', ':---'],
+      renderRow: (m, owner) => [formatModelName(m), m.soc, m.container, m.support, m.verification, formatRepo(m.repo, owner)],
+    },
+    {
       id: 'nkpack',
       title: 'Nikon DSLR &amp; COOLPIX A — XOR + <code>nkpack</code> Container',
       subtitle: 'CFW-FULL',
@@ -575,7 +584,7 @@ function renderSupportedCameras(data, stats) {
       const grpModels = data.models.filter((m) => m.brand === brand && m.group === grp.id);
       if (grpModels.length === 0) continue;
 
-      const rows = grpModels.map((m) => grp.renderRow(m, data.githubOwner));
+      const rows = grpModels.map((m) => grp.renderRow(m, m.repoOwner || data.githubOwner));
       const modelWord = grpModels.length === 1 ? 'model' : 'models';
       lines.push(
         '<details open>',

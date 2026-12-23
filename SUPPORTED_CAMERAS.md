@@ -1,18 +1,18 @@
 <!-- AUTO-GENERATED FILE — DO NOT EDIT MANUALLY. -->
 <!-- Edit models.json and run: node scripts/generate-docs.mjs -->
 
-# Supported Cameras (222 Verified Models)
+# Supported Cameras (223 Verified Models)
 
-> **222 verified camera models** and **220 companion repositories** (with decrypted partitions/streams and Ghidra 12.2 C decompilations), generated automatically from [`models.json`](./models.json).
+> **223 verified camera models** and **221 companion repositories** (with decrypted partitions/streams and Ghidra 12.2 C decompilations), generated automatically from [`models.json`](./models.json).
 
-**Jump to Brand:** [Panasonic Lumix (106)](#panasonic-lumix) · [Leica (4)](#leica) · [Fujifilm (55)](#fujifilm) · [Nikon (48)](#nikon) · [Canon (9)](#canon) · [← Back to README](./README.md)
+**Jump to Brand:** [Panasonic Lumix (106)](#panasonic-lumix) · [Leica (4)](#leica) · [Fujifilm (55)](#fujifilm) · [Nikon (49)](#nikon) · [Canon (9)](#canon) · [← Back to README](./README.md)
 
 | Brand | Verified Models | CFW-FULL | Read-Only | Plaintext `LENGTH=` | Companion Repos |
 | :--- | :---: | :---: | :---: | :---: | :---: |
 | [**Panasonic Lumix**](#panasonic-lumix) | 106 | 45 | 61 | 0 | 106 |
 | [**Leica**](#leica) | 4 | 3 | 1 | 0 | 4 |
 | [**Fujifilm**](#fujifilm) | 55 | 29 | 19 | 7 | 55 |
-| [**Nikon**](#nikon) | 48 | 37 | 11 | 0 | 48 |
+| [**Nikon**](#nikon) | 49 | 37 | 12 | 0 | 49 |
 | [**Canon**](#canon) | 9 | 0 | 9 | 0 | 7 |
 
 ---
@@ -317,7 +317,18 @@ These Bayer-sensor Fujifilm bodies use a multi-section plaintext container with 
 
 ## Nikon
 
-**48 verified models** · 37 `CFW-FULL` · 11 `Read-Only` · 48 companion repos
+**49 verified models** · 37 `CFW-FULL` · 12 `Read-Only` · 49 companion repos
+
+<details open>
+<summary><strong>Nikon COOLPIX — External Firmware Analysis (1 model — READ-ONLY companion research)</strong></summary>
+
+External static analysis resources; these entries do not imply support in the main CLI.
+
+| Model | SoC / CPU | Firmware Image | Support Level | Verification | Companion Repo |
+| :--- | :--- | :--- | :---: | :--- | :--- |
+| **COOLPIX P610** | — | Expanded v1.3 firmware image | READ-ONLY | External static analysis; 25,014 decompiled functions; no integrated CLI or released CFW | [nikon-coolpix-p610-firmware-tools](https://github.com/bradleyjnorman-glitch/nikon-coolpix-p610-firmware-tools) |
+
+</details>
 
 <details open>
 <summary><strong>Nikon DSLR &amp; COOLPIX A — XOR + <code>nkpack</code> Container (31 models — CFW-FULL)</strong></summary>
